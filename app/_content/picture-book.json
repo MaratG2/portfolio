@@ -1,0 +1,156 @@
+{
+  "ru": {
+    "role": "Инженер машинного обучения",
+    "hero": [
+      "Создаю инструменты",
+      "с ИИ."
+    ],
+    "projects": "Смотреть проекты",
+    "pdf": "Скачать PDF",
+    "nav": [
+      "Проекты",
+      "Опыт",
+      "Контакты"
+    ],
+    "work": "Проекты для бизнеса",
+    "formatsTitle": "Пять форматов. Одна студия.",
+    "formats": "Текст, изображения, видео, звук, 3D.",
+    "launched": "Собрал и запустил платформу.",
+    "visit": "Открыть Artillect",
+    "storyTitle": "ИИ ведёт ролевую игру.",
+    "storyLines": [
+      "Помнит решения игроков.",
+      "Telegram и Discord"
+    ],
+    "fashionTitle": "Одна модель. Разные позы.",
+    "fashionLine": "Настроил генерацию модных съёмок.",
+    "personal": "Личные проекты",
+    "atelierTitle": "Из картинки в 3D.",
+    "atelierHardware": "Одна видеокарта на 16 ГБ.",
+    "atelierLink": "Код LocalAtelier",
+    "maskTitle": "Ссылки вместо личных данных.",
+    "maskLine": "Проверил на двух тестовых приложениях.",
+    "chart": "Строки кода для подключения",
+    "manual": "Вручную",
+    "sdk": "С MaskRoute",
+    "checks": "Результаты проверки",
+    "results": [
+      "Тестовых атак отклонено",
+      "Обычных задач выполнено",
+      "Тестов прошли в CI"
+    ],
+    "report": "Отчёт о проверке",
+    "source": "Код MaskRoute",
+    "career": "Где я работал",
+    "part": "Частичная занятость",
+    "past": "Игры и интерактивные проекты",
+    "history": "Четыре команды",
+    "stack": "Что я умею",
+    "skillNames": [
+      "Проектирую системы",
+      "Собираю ИИ-агентов",
+      "Проверяю качество ответов",
+      "Запускаю сервисы",
+      "Генерирую изображения"
+    ],
+    "education": "Образование",
+    "degree": "Программная инженерия",
+    "university": "ИжГТУ",
+    "graduate": "Бакалавр, 2024",
+    "languages": "Языки",
+    "languageLevels": [
+      "Русский — родной",
+      "Английский — B2"
+    ],
+    "contact": "Обсудим вашу задачу?",
+    "mail": "Написать на почту",
+    "top": "Наверх",
+    "skip": "К содержимому",
+    "coverAlt": "Печатный станок выпускает бумажную птицу.",
+    "teapotAlt": "3D-чайник в LocalAtelier.",
+    "context": "Во втором приложении",
+    "roleDetails": "Путь до CTO",
+    "mediaAlt": [
+      "Плёнка огибает фотографию гор.",
+      "Книга раскрывается в замок.",
+      "Одна модель в двух позах."
+    ]
+  },
+  "en": {
+    "role": "Machine learning engineer",
+    "hero": [
+      "I build",
+      "AI tools."
+    ],
+    "projects": "Explore projects",
+    "pdf": "Download PDF",
+    "nav": [
+      "Projects",
+      "Experience",
+      "Contact"
+    ],
+    "work": "Projects for business",
+    "formatsTitle": "Five formats. One studio.",
+    "formats": "Text, images, video, audio, 3D.",
+    "launched": "Built and launched the platform.",
+    "visit": "Open Artillect",
+    "storyTitle": "AI hosts roleplaying games.",
+    "storyLines": [
+      "Remembers what players did.",
+      "Telegram and Discord"
+    ],
+    "fashionTitle": "Same model. Different poses.",
+    "fashionLine": "Built tools for fashion shoots.",
+    "personal": "Personal projects",
+    "atelierTitle": "From image to 3D.",
+    "atelierHardware": "One 16 GB graphics card.",
+    "atelierLink": "LocalAtelier code",
+    "maskTitle": "References replace personal data.",
+    "maskLine": "Tested on two sample apps.",
+    "chart": "Lines of integration code",
+    "manual": "By hand",
+    "sdk": "With MaskRoute",
+    "checks": "Validation results",
+    "results": [
+      "Test attacks rejected",
+      "Valid tasks completed",
+      "Tests passed in CI"
+    ],
+    "report": "Validation report",
+    "source": "MaskRoute code",
+    "career": "Where I worked",
+    "part": "Part-time",
+    "past": "Games and interactive projects",
+    "history": "Four teams",
+    "stack": "What I do",
+    "skillNames": [
+      "Design systems",
+      "Build AI agents",
+      "Evaluate model responses",
+      "Deploy services",
+      "Generate images"
+    ],
+    "education": "Education",
+    "degree": "Software engineering",
+    "university": "Izhevsk State Technical University",
+    "graduate": "Bachelor’s degree, 2024",
+    "languages": "Languages",
+    "languageLevels": [
+      "Russian — native",
+      "English — B2"
+    ],
+    "contact": "Have a project in mind?",
+    "mail": "Email me",
+    "top": "Back to top",
+    "skip": "Skip to content",
+    "coverAlt": "Press printing a paper bird.",
+    "teapotAlt": "3D teapot in LocalAtelier.",
+    "context": "In the second app",
+    "roleDetails": "Path to CTO",
+    "mediaAlt": [
+      "Film around a mountain photograph.",
+      "A pop-up castle and die.",
+      "One model in two poses."
+    ]
+  }
+}
