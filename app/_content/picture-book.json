@@ -1,4 +1,11 @@
 {
+  "timeSavedPercent": {
+    "Artillect": null,
+    "Adventarium": null,
+    "Model Agency": null,
+    "LocalAtelier": null,
+    "MaskRoute": null
+  },
   "ru": {
     "role": "Инженер машинного обучения",
     "hero": [
@@ -26,14 +33,15 @@
       "Автоматизировал проверку ответов.",
       "Telegram и Discord"
     ],
-    "reviewSavings": "Экономия времени — XX% (условно)",
+    "timeSaved": "Экономия времени",
+    "pending": "условно",
     "fashionTitle": "Новые позы без пересъёмки",
     "fashionLine": "ИИ сохраняет внешность модели.",
     "personal": "Личные проекты",
     "atelierTitle": "Из картинки в 3D-модель",
     "atelierHardware": "Видеокарта с 16 ГБ памяти.",
     "atelierLink": "Посмотреть LocalAtelier на GitHub",
-    "maskTitle": "ИИ помогает проверить бронь",
+    "maskTitle": "Маскирование персональных данных",
     "chart": "Строки кода для подключения",
     "manual": "Вручную",
     "sdk": "С MaskRoute",
@@ -74,8 +82,8 @@
     ],
     "atelierLine": "Студия работает на вашем компьютере.",
     "maskLines": [
-      "ИИ видит только условный код.",
-      "Сервис бронирования получает настоящий номер."
+      "ИИ получает текст с метками.",
+      "Оригиналы доступны после проверки прав."
     ],
     "otherSkills": [
       {
@@ -126,14 +134,15 @@
       "I automated response testing.",
       "Telegram and Discord"
     ],
-    "reviewSavings": "Time saved — XX% (figure pending)",
+    "timeSaved": "Time saved",
+    "pending": "pending",
     "fashionTitle": "New poses without reshoots",
     "fashionLine": "The model’s appearance stays consistent.",
     "personal": "Personal projects",
     "atelierTitle": "Turn a picture into 3D",
     "atelierHardware": "One 16 GB graphics card.",
     "atelierLink": "View LocalAtelier on GitHub",
-    "maskTitle": "AI helps check a reservation",
+    "maskTitle": "Masking personal data",
     "chart": "Lines of code for integration",
     "manual": "Written by hand",
     "sdk": "With MaskRoute",
@@ -174,8 +183,8 @@
     ],
     "atelierLine": "Runs on your own computer.",
     "maskLines": [
-      "AI sees a placeholder.",
-      "Booking software receives the number."
+      "AI receives text with placeholders.",
+      "Only authorized tools receive originals."
     ],
     "otherSkills": [
       {

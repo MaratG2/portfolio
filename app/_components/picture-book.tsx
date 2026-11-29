@@ -23,6 +23,22 @@ function ArrowLink({ href, children }: { href: string; children: React.ReactNode
   return <a className={s.textLink} href={href}>{children}<span aria-hidden="true">↗</span></a>;
 }
 
+function ProjectHeader({ name, lang }: { name: keyof typeof copy.timeSavedPercent; lang: Language }) {
+  const percent: number | null = copy.timeSavedPercent[name];
+  const t = copy[lang];
+  const value = percent === null ? "XX%" : (percent / 100).toLocaleString(lang, { style: "percent", maximumFractionDigits: 2 });
+
+  return (
+    <header className={s.projectHeader}>
+      <p className={s.projectName}>{name}</p>
+      <dl className={s.saving}>
+        <dt>{t.timeSaved}</dt>
+        <dd><strong>{value}</strong>{percent === null && <small> · {t.pending}</small>}</dd>
+      </dl>
+    </header>
+  );
+}
+
 function Work({ lang }: { lang: Language }) {
   const t = copy[lang];
   const [filmAlt, storyAlt, fashionAlt] = t.mediaAlt;
@@ -31,7 +47,7 @@ function Work({ lang }: { lang: Language }) {
       <h2 className={s.sectionTitle} id="work-title">{t.work}</h2>
       <article className={s.feature}>
         <div className={s.featureCopy}>
-          <p className={s.projectName}>Artillect</p>
+          <ProjectHeader name="Artillect" lang={lang} />
           <h3>{t.formatsTitle}</h3>
           <p>{t.formats}</p>
           <p>{t.prompts}</p>
@@ -42,15 +58,14 @@ function Work({ lang }: { lang: Language }) {
       <div className={s.pair}>
         <article id="adventarium" className={s.story}>
           <Image src={art + "/story.webp"} width={1020} height={680} sizes="(max-width: 700px) 92vw, 46vw" alt={storyAlt} />
-          <p className={s.projectName}>Adventarium</p>
+          <ProjectHeader name="Adventarium" lang={lang} />
           <h3>{t.storyTitle}</h3>
           <p>{t.storyLines[0]}</p>
-          <p className={s.caseResult}>{t.reviewSavings}</p>
           <p className={s.note}>{t.storyLines[1]}</p>
         </article>
         <article className={s.story}>
           <Image src={art + "/fashion.webp"} width={1020} height={680} sizes="(max-width: 700px) 92vw, 46vw" alt={fashionAlt} />
-          <p className={s.projectName}>Model Agency</p>
+          <ProjectHeader name="Model Agency" lang={lang} />
           <h3>{t.fashionTitle}</h3>
           <p>{t.fashionLine}</p>
         </article>
@@ -67,14 +82,14 @@ function PersonalProjects({ lang }: { lang: Language }) {
       <div className={s.personalPair}>
         <article className={s.atelier}>
           <Image src={art + "/teapot.webp"} width={739} height={576} sizes="(max-width: 740px) 92vw, 45vw" alt={t.teapotAlt} />
-          <p className={s.projectName}>LocalAtelier</p>
+          <ProjectHeader name="LocalAtelier" lang={lang} />
           <h3>{t.atelierTitle}</h3>
           <p>{t.atelierLine}</p>
           <p>{t.atelierHardware}</p>
           <ArrowLink href={projectMeta.LocalAtelier.repo}>{t.atelierLink}</ArrowLink>
         </article>
-        <article className={s.mask}>
-          <p className={s.projectName}>MaskRoute</p>
+        <article className={s.mask} id="maskroute">
+          <ProjectHeader name="MaskRoute" lang={lang} />
           <h3>{t.maskTitle}</h3>
           {t.maskLines.map(line => <p key={line}>{line}</p>)}
           <figure className={s.chart}>
