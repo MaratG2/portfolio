@@ -10,11 +10,10 @@ const art = "/work/picture-book";
 export const bookViewport: Viewport = { themeColor: "#f8f5ee", colorScheme: "light" };
 
 export function bookMetadata(lang: Language): Metadata {
-  const name = profiles[lang].name;
-  const title = `${name} · ${copy[lang].role}`;
+  const t = copy[lang];
   return {
-    title,
-    description: lang === "ru" ? "Проекты, результаты и опыт Марата Газизулина в картинках." : "An illustrated résumé of Marat Gazizulin’s projects, results and experience.",
+    title: `${profiles[lang].name} · ${t.role}`,
+    description: `${t.hero.join(" ")}. ${t.approach.join(" ")}`,
     robots: { index: false, follow: true },
     alternates: { languages: { ru: "https://maratg2.ru/test", en: "https://maratg2.ru/en/test" } },
   };
@@ -35,17 +34,18 @@ function Work({ lang }: { lang: Language }) {
           <p className={s.projectName}>Artillect</p>
           <h3>{t.formatsTitle}</h3>
           <p>{t.formats}</p>
-          <p>{t.launched}</p>
+          <p>{t.prompts}</p>
           <ArrowLink href={links.artillect}>{t.visit}</ArrowLink>
         </div>
         <Image src={art + "/film.webp"} width={1350} height={900} sizes="(max-width: 740px) 92vw, 54vw" alt={filmAlt} className={s.film} />
       </article>
       <div className={s.pair}>
-        <article className={s.story}>
+        <article id="adventarium" className={s.story}>
           <Image src={art + "/story.webp"} width={1020} height={680} sizes="(max-width: 700px) 92vw, 46vw" alt={storyAlt} />
           <p className={s.projectName}>Adventarium</p>
           <h3>{t.storyTitle}</h3>
           <p>{t.storyLines[0]}</p>
+          <p className={s.caseResult}>{t.reviewSavings}</p>
           <p className={s.note}>{t.storyLines[1]}</p>
         </article>
         <article className={s.story}>
@@ -199,6 +199,7 @@ export default function PictureBook({ lang }: { lang: Language }) {
           <div className={s.heroCopy}>
             <p className={s.role}>{t.role}</p>
             <h1 id="cover-title">{t.hero[0]} <em>{t.hero[1]}</em></h1>
+            <div className={s.approach}>{t.approach.map(line => <p key={line}>{line}</p>)}</div>
             <div className={s.heroLinks}>
               <a className={s.primary} href="#work">{t.projects}<span aria-hidden="true">↓</span></a>
               <a className={s.pdf} href={pdf} download>{t.pdf}</a>
@@ -215,7 +216,6 @@ export default function PictureBook({ lang }: { lang: Language }) {
         <div className={s.contactInner}>
           <div>
             <h2>{t.contact}</h2>
-            <div className={s.hiring}>{t.contactLines.map(line => <p key={line}>{line}</p>)}</div>
             <a href={links.email} className={s.primary}>{t.mail}<span aria-hidden="true">↗</span></a>
             <a href={links.email} className={s.address}>{links.emailAddress}</a>
           </div>

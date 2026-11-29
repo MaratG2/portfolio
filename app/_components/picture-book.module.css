@@ -51,11 +51,12 @@
 .role { display: flex; align-items: center; gap: 12px; }
 .role::before { content: ""; width: 30px; height: 2px; background: currentColor; flex: none; }
 .hero h1 {
-  max-width: 10.7em; margin: 21px 0 31px;
+  max-width: 10.7em; margin: 21px 0 16px;
   font-size: clamp(3.1rem, 6.55vw, 6rem); font-weight: 580; line-height: 1.015;
   letter-spacing: -.063em; text-wrap: initial;
 }
 .hero h1 em { display: block; font-style: normal; color: var(--blue); }
+.approach { margin-bottom: clamp(20px, 2vw, 30px); }
 .press { width: 100%; height: auto; mix-blend-mode: darken; }
 .heroLinks, .linkRow { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 22px; }
 .primary, .pdf, .textLink { display: inline-flex; align-items: center; min-height: 46px; font-weight: 550; }
@@ -85,6 +86,7 @@
 .book .story .projectName, .book .atelier .projectName { margin-top: 22px; }
 .story h3, .personalPair h3 { margin: 7px 0 13px; font-size: clamp(1.85rem, 3.05vw, 3rem); line-height: 1.1; letter-spacing: -.046em; text-wrap: initial; }
 .note, .when, .shortList, .backgroundInfo section > p { color: var(--quiet); }
+.story .caseResult { margin-top: 8px; }
 .book .note { font-size: 1rem; margin-top: 5px; }
 .personalPair { align-items: start; }
 .atelier img { width: 100%; height: auto; aspect-ratio: 1.8; object-fit: cover; object-position: center 50%; border-radius: 10px; }
@@ -126,8 +128,7 @@
 .toolList { display: flex; flex-wrap: wrap; gap: 4px 18px; padding: 0 0 16px; font-size: 1rem; color: var(--quiet); }
 .footer { background: #e0e9ff; }
 .contactInner { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 30px; padding-block: clamp(40px, 6vw, 82px); }
-.contactInner h2 { margin-bottom: 14px; }
-.hiring { display: grid; gap: 4px; margin-bottom: 24px; }
+.contactInner h2 { margin-bottom: 24px; }
 .practices { list-style: none; padding: 0 0 14px; display: grid; gap: 4px; }
 .address { display: block; width: fit-content; max-width: 100%; overflow-wrap: anywhere; margin-top: 12px; padding-block: 8px; }
 .footerLinks { display: grid; grid-template-columns: auto auto; gap: 2px 24px; }
@@ -146,7 +147,7 @@
   .nav { order: 3; width: 100%; justify-content: flex-start; gap: 26px; }
   .nav a { min-height: 42px; }
   .hero { grid-template-columns: minmax(0,1fr); min-height: 0; gap: 28px; padding-block: 33px; }
-  .hero h1 { max-width: 10em; font-size: clamp(2.7rem, 10.5vw, 4.4rem); margin: 15px 0 22px; }
+  .hero h1 { max-width: 10em; font-size: clamp(2.7rem, 10.5vw, 4.4rem); margin: 15px 0 12px; }
   .press { justify-self: center; width: min(100%, 440px); }
   .feature, .personalPair, .backgroundInfo { grid-template-columns: minmax(0, 1fr); }
   .featureCopy { padding: 26px 24px 8px; }

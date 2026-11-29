@@ -2,8 +2,12 @@
   "ru": {
     "role": "Инженер машинного обучения",
     "hero": [
-      "Убираю рутину",
-      "с помощью ИИ"
+      "Сокращаю сроки",
+      "и затраты"
+    ],
+    "approach": [
+      "Нахожу, что замедляет весь процесс.",
+      "Внедряю ИИ на этом этапе."
     ],
     "projects": "Смотреть проекты",
     "pdf": "Скачать PDF",
@@ -12,18 +16,19 @@
       "Опыт",
       "Контакты"
     ],
-    "work": "Проекты для бизнеса",
-    "formatsTitle": "Студия для создания контента",
+    "work": "Что изменилось в работе",
+    "formatsTitle": "Запустил студию для создания контента",
     "formats": "Текст, изображения, видео, звук, 3D.",
-    "launched": "Отвечал за разработку и запуск.",
+    "prompts": "Запросы для ИИ готовятся автоматически.",
     "visit": "Открыть Artillect",
     "storyTitle": "ИИ ведёт ролевую игру",
     "storyLines": [
-      "Ведущий помнит решения игроков.",
+      "Автоматизировал проверку ответов.",
       "Telegram и Discord"
     ],
-    "fashionTitle": "Фотосъёмка одежды с ИИ",
-    "fashionLine": "Одна модель в разных позах.",
+    "reviewSavings": "Экономия времени — XX% (условно)",
+    "fashionTitle": "Новые позы без пересъёмки",
+    "fashionLine": "ИИ сохраняет внешность модели.",
     "personal": "Личные проекты",
     "atelierTitle": "Из картинки в 3D-модель",
     "atelierHardware": "Видеокарта с 16 ГБ памяти.",
@@ -35,7 +40,7 @@
     "checks": "Проверка на двух тестовых приложениях",
     "results": [
       "Попытки обойти защиту отклонены",
-      "Обычные задачи выполнены",
+      "Выполнено разрешённых задач",
       "Автоматические тесты пройдены"
     ],
     "report": "Отчёт о проверке",
@@ -60,7 +65,7 @@
     "skip": "К содержимому",
     "coverAlt": "Печатный станок выпускает бумажную птицу.",
     "teapotAlt": "3D-чайник в LocalAtelier.",
-    "context": "Во втором приложении",
+    "context": "В трекере задач",
     "roleDetails": "Путь до CTO",
     "mediaAlt": [
       "Плёнка огибает фотографию гор.",
@@ -92,17 +97,17 @@
           "Unity"
         ]
       }
-    ],
-    "contactLines": [
-      "Помогу сократить расходы на рутину.",
-      "Оценим, где ИИ принесёт прибыль."
     ]
   },
   "en": {
     "role": "Machine learning engineer",
     "hero": [
-      "I automate",
-      "repetitive tasks"
+      "Faster turnaround,",
+      "lower costs"
+    ],
+    "approach": [
+      "I find the slowest step.",
+      "I automate it with AI."
     ],
     "projects": "Explore projects",
     "pdf": "Download PDF",
@@ -111,18 +116,19 @@
       "Experience",
       "Contact"
     ],
-    "work": "Projects at work",
-    "formatsTitle": "One studio for five formats",
+    "work": "How the work changed",
+    "formatsTitle": "Launched an AI content studio",
     "formats": "Text, images, video, audio, 3D.",
-    "launched": "Built and launched the studio.",
+    "prompts": "The studio writes AI prompts.",
     "visit": "Open Artillect",
-    "storyTitle": "AI hosts a roleplaying game",
+    "storyTitle": "AI runs a role-playing game",
     "storyLines": [
-      "It remembers each player’s choices.",
+      "I automated response testing.",
       "Telegram and Discord"
     ],
-    "fashionTitle": "Fashion shoots with AI",
-    "fashionLine": "One model in different poses.",
+    "reviewSavings": "Time saved — XX% (figure pending)",
+    "fashionTitle": "New poses without reshoots",
+    "fashionLine": "The model’s appearance stays consistent.",
     "personal": "Personal projects",
     "atelierTitle": "Turn a picture into 3D",
     "atelierHardware": "One 16 GB graphics card.",
@@ -134,7 +140,7 @@
     "checks": "Results from two test apps",
     "results": [
       "Test attacks blocked",
-      "Routine tasks completed",
+      "Allowed tasks completed",
       "Automated tests passed"
     ],
     "report": "Validation report",
@@ -159,7 +165,7 @@
     "skip": "Skip to content",
     "coverAlt": "Press printing a paper bird.",
     "teapotAlt": "3D teapot in LocalAtelier.",
-    "context": "In the second app",
+    "context": "In the issue tracker",
     "roleDetails": "Path to CTO",
     "mediaAlt": [
       "Film around a mountain photograph.",
@@ -191,10 +197,6 @@
           "Unity"
         ]
       }
-    ],
-    "contactLines": [
-      "I can automate costly tasks.",
-      "Let’s estimate the financial return."
     ]
   }
 }

@@ -45,8 +45,8 @@
       {
         "title": "Проектирование AI-систем",
         "pictureBook": {
-          "title": "Выбираю, что автоматизировать",
-          "practices": ["Разбираю, где команда теряет время.", "Сравниваю стоимость решений.", "Проектирую систему под задачу."]
+          "title": "Выбираю этап для автоматизации",
+          "practices": ["Разбираю процесс по шагам.", "Оцениваю длительность всего цикла.", "Считаю стоимость одной операции.", "Проектирую систему под задачу."]
         },
         "description": "От бизнес-требований до архитектуры: компоненты, потоки данных, распределение задач и интеграция моделей.",
         "tools": "System Design / UML / BPMN"
@@ -395,8 +395,8 @@
       {
         "title": "AI system design",
         "pictureBook": {
-          "title": "Choose what to automate",
-          "practices": ["Find repetitive work.", "Compare costs.", "Design the system."]
+          "title": "Choose which step to automate",
+          "practices": ["Map the steps.", "Estimate total cycle time.", "Calculate cost per task.", "Design the system."]
         },
         "description": "From requirements to architecture: components, data flows, task distribution and model integration.",
         "tools": "System Design / UML / BPMN"
