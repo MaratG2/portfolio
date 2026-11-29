@@ -126,7 +126,9 @@
 .toolList { display: flex; flex-wrap: wrap; gap: 4px 18px; padding: 0 0 16px; font-size: 1rem; color: var(--quiet); }
 .footer { background: #e0e9ff; }
 .contactInner { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 30px; padding-block: clamp(40px, 6vw, 82px); }
-.contactInner h2 { margin-bottom: 26px; }
+.contactInner h2 { margin-bottom: 14px; }
+.hiring { display: grid; gap: 4px; margin-bottom: 24px; }
+.practices { list-style: none; padding: 0 0 14px; display: grid; gap: 4px; }
 .address { display: block; width: fit-content; max-width: 100%; overflow-wrap: anywhere; margin-top: 12px; padding-block: 8px; }
 .footerLinks { display: grid; grid-template-columns: auto auto; gap: 2px 24px; }
 .colophon { border-top: 1px solid #a9b8d3; display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 68px; font-size: .94rem; }

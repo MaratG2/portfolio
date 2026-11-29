@@ -44,26 +44,46 @@
     "skills": [
       {
         "title": "Проектирование AI-систем",
+        "pictureBook": {
+          "title": "Выбираю, что автоматизировать",
+          "practices": ["Разбираю, где команда теряет время.", "Сравниваю стоимость решений.", "Проектирую систему под задачу."]
+        },
         "description": "От бизнес-требований до архитектуры: компоненты, потоки данных, распределение задач и интеграция моделей.",
         "tools": "System Design / UML / BPMN"
       },
       {
         "title": "LLM-приложения, агенты и RAG",
+        "pictureBook": {
+          "title": "Создаю ИИ-помощников",
+          "practices": ["Подключаю языковые модели (LLM).", "Настраиваю поиск по документам (RAG).", "Настраиваю память и действия помощника."]
+        },
         "description": "Многоэтапные процессы в Dify с разными моделями и памятью. RAG для генерации промптов под выбранный сценарий.",
         "tools": "Dify / n8n / LangGraph / LangChain / Qdrant / Hermes / Cursor Agents / Codex"
       },
       {
         "title": "Оценка и наблюдаемость",
+        "pictureBook": {
+          "title": "Проверяю качество ответов",
+          "practices": ["Проверяю ответы на примерах.", "Нахожу причины ошибок.", "Слежу за скоростью работы."]
+        },
         "description": "Автоматическая оценка ответов на датасете, анализ качества и производительности. Трассировка и мониторинг, в том числе Langfuse.",
         "tools": "Dataset evals / Langfuse / Grafana / Uptime Kuma"
       },
       {
         "title": "Backend и внедрение",
+        "pictureBook": {
+          "title": "Встраиваю ИИ в сервисы",
+          "practices": ["Подключаю модели и базы данных.", "Запускаю модели на видеокартах."]
+        },
         "description": "Python API, базы данных и тесты. Интеграция внешних моделей и выполнение задач на GPU-сервере компании.",
         "tools": "Python / FastAPI / SQL / Docker / CI/CD / OpenRouter / fal.ai / OpenAI API"
       },
       {
         "title": "Генеративные медиа",
+        "pictureBook": {
+          "title": "Создаю инструменты для контента",
+          "practices": ["Генерация изображений, видео, звука, 3D.", "Обучаю модели сохранять внешность."]
+        },
         "description": "Генерация и редактирование изображений, видео, аудио и 3D. ComfyUI, кастомные ноды и обучение LoRA для визуальных задач.",
         "tools": "ComfyUI / Runpod / Custom Nodes / LoRA / ControlNet / Training"
       }
@@ -374,26 +394,46 @@
     "skills": [
       {
         "title": "AI system design",
+        "pictureBook": {
+          "title": "Choose what to automate",
+          "practices": ["Find repetitive work.", "Compare costs.", "Design the system."]
+        },
         "description": "From requirements to architecture: components, data flows, task distribution and model integration.",
         "tools": "System Design / UML / BPMN"
       },
       {
         "title": "LLM applications, agents & RAG",
+        "pictureBook": {
+          "title": "Build AI assistants",
+          "practices": ["Connect language models (LLMs).", "Search source documents using RAG.", "Give assistants memory and tools."]
+        },
         "description": "Multi-step Dify workflows with multiple models and memory. RAG for scenario-specific prompt generation.",
         "tools": "Dify / n8n / LangGraph / LangChain / Qdrant / Hermes / Cursor Agents / Codex"
       },
       {
         "title": "Evaluation & observability",
+        "pictureBook": {
+          "title": "Check answer quality",
+          "practices": ["Test answers against examples.", "Trace errors.", "Track response times."]
+        },
         "description": "Automated dataset-based answer evaluation, quality and performance analysis. Tracing and monitoring, including Langfuse.",
         "tools": "Dataset evals / Langfuse / Grafana / Uptime Kuma"
       },
       {
         "title": "Backend & deployment",
+        "pictureBook": {
+          "title": "Integrate AI into products",
+          "practices": ["Connect models and databases.", "Run models on GPUs."]
+        },
         "description": "Python APIs, databases and tests. External model integration and execution on company-hosted GPUs.",
         "tools": "Python / FastAPI / SQL / Docker / CI/CD / OpenRouter / fal.ai / OpenAI API"
       },
       {
         "title": "Generative media",
+        "pictureBook": {
+          "title": "Build tools for creators",
+          "practices": ["Images, video, audio and 3D.", "Train models for consistent characters."]
+        },
         "description": "Image, video, audio and 3D generation and editing. ComfyUI, custom nodes and LoRA training for visual tasks.",
         "tools": "ComfyUI / Runpod / Custom Nodes / LoRA / ControlNet / Training"
       }

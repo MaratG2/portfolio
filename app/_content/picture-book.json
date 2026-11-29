@@ -2,8 +2,8 @@
   "ru": {
     "role": "Инженер машинного обучения",
     "hero": [
-      "Создаю инструменты",
-      "с ИИ."
+      "Убираю рутину",
+      "с помощью ИИ"
     ],
     "projects": "Смотреть проекты",
     "pdf": "Скачать PDF",
@@ -13,46 +13,38 @@
       "Контакты"
     ],
     "work": "Проекты для бизнеса",
-    "formatsTitle": "Пять форматов. Одна студия.",
+    "formatsTitle": "Студия для создания контента",
     "formats": "Текст, изображения, видео, звук, 3D.",
-    "launched": "Собрал и запустил платформу.",
+    "launched": "Отвечал за разработку и запуск.",
     "visit": "Открыть Artillect",
-    "storyTitle": "ИИ ведёт ролевую игру.",
+    "storyTitle": "ИИ ведёт ролевую игру",
     "storyLines": [
-      "Помнит решения игроков.",
+      "Ведущий помнит решения игроков.",
       "Telegram и Discord"
     ],
-    "fashionTitle": "Одна модель. Разные позы.",
-    "fashionLine": "Настроил генерацию модных съёмок.",
+    "fashionTitle": "Фотосъёмка одежды с ИИ",
+    "fashionLine": "Одна модель в разных позах.",
     "personal": "Личные проекты",
-    "atelierTitle": "Из картинки в 3D.",
-    "atelierHardware": "Одна видеокарта на 16 ГБ.",
-    "atelierLink": "Код LocalAtelier",
-    "maskTitle": "Ссылки вместо личных данных.",
-    "maskLine": "Проверил на двух тестовых приложениях.",
+    "atelierTitle": "Из картинки в 3D-модель",
+    "atelierHardware": "Видеокарта с 16 ГБ памяти.",
+    "atelierLink": "Посмотреть LocalAtelier на GitHub",
+    "maskTitle": "ИИ помогает проверить бронь",
     "chart": "Строки кода для подключения",
     "manual": "Вручную",
     "sdk": "С MaskRoute",
-    "checks": "Результаты проверки",
+    "checks": "Проверка на двух тестовых приложениях",
     "results": [
-      "Тестовых атак отклонено",
-      "Обычных задач выполнено",
-      "Тестов прошли в CI"
+      "Попытки обойти защиту отклонены",
+      "Обычные задачи выполнены",
+      "Автоматические тесты пройдены"
     ],
     "report": "Отчёт о проверке",
-    "source": "Код MaskRoute",
+    "source": "MaskRoute на GitHub",
     "career": "Где я работал",
     "part": "Частичная занятость",
     "past": "Игры и интерактивные проекты",
-    "history": "Четыре команды",
+    "history": "Где создавал игры",
     "stack": "Что я умею",
-    "skillNames": [
-      "Проектирую системы",
-      "Собираю ИИ-агентов",
-      "Проверяю качество ответов",
-      "Запускаю сервисы",
-      "Генерирую изображения"
-    ],
     "education": "Образование",
     "degree": "Программная инженерия",
     "university": "ИжГТУ",
@@ -62,8 +54,8 @@
       "Русский — родной",
       "Английский — B2"
     ],
-    "contact": "Обсудим вашу задачу?",
-    "mail": "Написать на почту",
+    "contact": "Ищу работу ML-инженером",
+    "mail": "Предложить вакансию",
     "top": "Наверх",
     "skip": "К содержимому",
     "coverAlt": "Печатный станок выпускает бумажную птицу.",
@@ -74,13 +66,43 @@
       "Плёнка огибает фотографию гор.",
       "Книга раскрывается в замок.",
       "Одна модель в двух позах."
+    ],
+    "atelierLine": "Студия работает на вашем компьютере.",
+    "maskLines": [
+      "ИИ видит только условный код.",
+      "Сервис бронирования получает настоящий номер."
+    ],
+    "otherSkills": [
+      {
+        "title": "Руковожу разработкой",
+        "practices": [
+          "Планирую релизы.",
+          "Нанимаю инженеров.",
+          "Координирую работу команды."
+        ],
+        "tools": []
+      },
+      {
+        "title": "Создаю игры",
+        "practices": [
+          "Разрабатываю игровые механики и мультиплеер."
+        ],
+        "tools": [
+          "C#",
+          "Unity"
+        ]
+      }
+    ],
+    "contactLines": [
+      "Помогу сократить расходы на рутину.",
+      "Оценим, где ИИ принесёт прибыль."
     ]
   },
   "en": {
     "role": "Machine learning engineer",
     "hero": [
-      "I build",
-      "AI tools."
+      "I automate",
+      "repetitive tasks"
     ],
     "projects": "Explore projects",
     "pdf": "Download PDF",
@@ -89,47 +111,39 @@
       "Experience",
       "Contact"
     ],
-    "work": "Projects for business",
-    "formatsTitle": "Five formats. One studio.",
+    "work": "Projects at work",
+    "formatsTitle": "One studio for five formats",
     "formats": "Text, images, video, audio, 3D.",
-    "launched": "Built and launched the platform.",
+    "launched": "Built and launched the studio.",
     "visit": "Open Artillect",
-    "storyTitle": "AI hosts roleplaying games.",
+    "storyTitle": "AI hosts a roleplaying game",
     "storyLines": [
-      "Remembers what players did.",
+      "It remembers each player’s choices.",
       "Telegram and Discord"
     ],
-    "fashionTitle": "Same model. Different poses.",
-    "fashionLine": "Built tools for fashion shoots.",
+    "fashionTitle": "Fashion shoots with AI",
+    "fashionLine": "One model in different poses.",
     "personal": "Personal projects",
-    "atelierTitle": "From image to 3D.",
+    "atelierTitle": "Turn a picture into 3D",
     "atelierHardware": "One 16 GB graphics card.",
-    "atelierLink": "LocalAtelier code",
-    "maskTitle": "References replace personal data.",
-    "maskLine": "Tested on two sample apps.",
-    "chart": "Lines of integration code",
-    "manual": "By hand",
+    "atelierLink": "View LocalAtelier on GitHub",
+    "maskTitle": "AI helps check a reservation",
+    "chart": "Lines of code for integration",
+    "manual": "Written by hand",
     "sdk": "With MaskRoute",
-    "checks": "Validation results",
+    "checks": "Results from two test apps",
     "results": [
-      "Test attacks rejected",
-      "Valid tasks completed",
-      "Tests passed in CI"
+      "Test attacks blocked",
+      "Routine tasks completed",
+      "Automated tests passed"
     ],
     "report": "Validation report",
-    "source": "MaskRoute code",
-    "career": "Where I worked",
+    "source": "MaskRoute on GitHub",
+    "career": "Where I’ve worked",
     "part": "Part-time",
     "past": "Games and interactive projects",
-    "history": "Four teams",
+    "history": "My game development teams",
     "stack": "What I do",
-    "skillNames": [
-      "Design systems",
-      "Build AI agents",
-      "Evaluate model responses",
-      "Deploy services",
-      "Generate images"
-    ],
     "education": "Education",
     "degree": "Software engineering",
     "university": "Izhevsk State Technical University",
@@ -139,8 +153,8 @@
       "Russian — native",
       "English — B2"
     ],
-    "contact": "Have a project in mind?",
-    "mail": "Email me",
+    "contact": "Seeking a machine learning role",
+    "mail": "Email me about a role",
     "top": "Back to top",
     "skip": "Skip to content",
     "coverAlt": "Press printing a paper bird.",
@@ -151,6 +165,36 @@
       "Film around a mountain photograph.",
       "A pop-up castle and die.",
       "One model in two poses."
+    ],
+    "atelierLine": "Runs on your own computer.",
+    "maskLines": [
+      "AI sees a placeholder.",
+      "Booking software receives the number."
+    ],
+    "otherSkills": [
+      {
+        "title": "Lead engineering teams",
+        "practices": [
+          "Plan releases.",
+          "Hire engineers.",
+          "Coordinate the team’s work."
+        ],
+        "tools": []
+      },
+      {
+        "title": "Build games",
+        "practices": [
+          "Develop gameplay and multiplayer systems."
+        ],
+        "tools": [
+          "C#",
+          "Unity"
+        ]
+      }
+    ],
+    "contactLines": [
+      "I can automate costly tasks.",
+      "Let’s estimate the financial return."
     ]
   }
 }

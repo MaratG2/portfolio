@@ -6,13 +6,6 @@ import { links, maskroute, profiles, projectMeta, type Language } from "../_cont
 import s from "./picture-book.module.css";
 
 const art = "/work/picture-book";
-const skillTools = [
-  ["UML", "BPMN"],
-  ["Dify", "LangGraph", "Qdrant"],
-  ["Langfuse", "Grafana"],
-  ["Python", "FastAPI", "SQL", "Docker"],
-  ["ComfyUI", "Runpod", "LoRA"],
-];
 
 export const bookViewport: Viewport = { themeColor: "#f8f5ee", colorScheme: "light" };
 
@@ -76,13 +69,14 @@ function PersonalProjects({ lang }: { lang: Language }) {
           <Image src={art + "/teapot.webp"} width={739} height={576} sizes="(max-width: 740px) 92vw, 45vw" alt={t.teapotAlt} />
           <p className={s.projectName}>LocalAtelier</p>
           <h3>{t.atelierTitle}</h3>
+          <p>{t.atelierLine}</p>
           <p>{t.atelierHardware}</p>
           <ArrowLink href={projectMeta.LocalAtelier.repo}>{t.atelierLink}</ArrowLink>
         </article>
         <article className={s.mask}>
           <p className={s.projectName}>MaskRoute</p>
           <h3>{t.maskTitle}</h3>
-          <p>{t.maskLine}</p>
+          {t.maskLines.map(line => <p key={line}>{line}</p>)}
           <figure className={s.chart}>
             <figcaption>{t.chart}</figcaption>
             {[{ label: t.manual, lines: 153 }, { label: t.sdk, lines: 101 }].map(({ label, lines }) => (
@@ -149,14 +143,21 @@ function Experience({ lang }: { lang: Language }) {
 
 function Skills({ lang }: { lang: Language }) {
   const t = copy[lang];
+  const skills = profiles[lang].skills.map(skill => ({
+    ...skill.pictureBook,
+    tools: skill.tools.split(" / "),
+  }));
   return (
     <div className={s.backgroundInfo}>
       <section aria-labelledby="skills-title">
         <h2 id="skills-title">{t.stack}</h2>
-        {t.skillNames.map((name, i) => (
-          <details className={s.detail} key={name}>
-            <summary>{name}</summary>
-            <ul className={s.toolList}>{skillTools[i].map(tool => <li key={tool}>{tool}</li>)}</ul>
+        {[...skills, ...t.otherSkills].map(skill => (
+          <details className={s.detail} key={skill.title}>
+            <summary>{skill.title}</summary>
+            <ul className={s.practices}>{skill.practices.map(line => <li key={line}>{line}</li>)}</ul>
+            {skill.tools.length > 0 && (
+              <ul className={s.toolList}>{skill.tools.map(tool => <li key={tool}>{tool}</li>)}</ul>
+            )}
           </details>
         ))}
       </section>
@@ -214,6 +215,7 @@ export default function PictureBook({ lang }: { lang: Language }) {
         <div className={s.contactInner}>
           <div>
             <h2>{t.contact}</h2>
+            <div className={s.hiring}>{t.contactLines.map(line => <p key={line}>{line}</p>)}</div>
             <a href={links.email} className={s.primary}>{t.mail}<span aria-hidden="true">↗</span></a>
             <a href={links.email} className={s.address}>{links.emailAddress}</a>
           </div>
