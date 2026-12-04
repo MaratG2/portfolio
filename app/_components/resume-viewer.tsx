@@ -14,7 +14,7 @@ export default function ResumeViewer({ lang }: { lang: Language }) {
   return <main className="cv-viewer">
     <header className="cv-toolbar">
       <div className="cv-toolbar-inner">
-        <Link href={ru ? "/" : "/en"} className="cv-back"><span aria-hidden="true">←</span>{ru ? "Назад" : "Back"}</Link>
+        <Link href={ru ? "/old" : "/en/old"} className="cv-back"><span aria-hidden="true">←</span>{ru ? "Назад" : "Back"}</Link>
         <h1>{profiles[lang].name}<span>ML Engineer</span></h1>
         <a href={`/cv/marat-gazizulin-cv-${lang}.pdf`} download className="btn btn-primary">{ru ? "Скачать PDF" : "Download PDF"}<Arrow down /></a>
       </div>

@@ -29,7 +29,7 @@ export default function Portfolio({ lang }: { lang: Language }) {
   const p = profiles[lang];
   const s = p.site;
   const ru = lang === "ru";
-  const home = ru ? "/" : "/en";
+  const home = ru ? "/old" : "/en/old";
   const resumeHref = ru ? "/resume" : "/en/resume";
   const pdfHref = `/cv/marat-gazizulin-cv-${lang}.pdf`;
   const nav = [["work", s.nav.work], ["open-source", s.nav.open], ["experience", s.nav.experience], ["skills", s.nav.stack], ["contact", s.nav.contact]];
@@ -47,8 +47,8 @@ export default function Portfolio({ lang }: { lang: Language }) {
       <nav className="topnav" aria-label={ru ? "Разделы" : "Sections"}>{nav.map(([id, label]) => <a key={id} href={`#${id}`}>{label}</a>)}</nav>
       <div className="top-tools">
         <nav className="lang" aria-label={ru ? "Язык" : "Language"}>
-          <Link href="/" hrefLang="ru" lang="ru" aria-current={ru ? "page" : undefined}>RU</Link>
-          <Link href="/en" hrefLang="en" lang="en" aria-current={!ru ? "page" : undefined}>EN</Link>
+          <Link href="/old" hrefLang="ru" lang="ru" aria-current={ru ? "page" : undefined}>RU</Link>
+          <Link href="/en/old" hrefLang="en" lang="en" aria-current={!ru ? "page" : undefined}>EN</Link>
         </nav>
         <Link className="top-cv" href={resumeHref}>{s.resume}</Link>
       </div>

@@ -1,4 +1,8 @@
-import Portfolio, { profileMetadata } from "../_components/portfolio";
+import Greeting, { greetingMetadata, greetingViewport } from "../_components/greeting";
 
-export const metadata = profileMetadata("ru");
-export default function Home() { return <Portfolio lang="ru" />; }
+export const metadata = greetingMetadata("ru");
+export const viewport = greetingViewport;
+
+export default function Home() {
+  return <Greeting lang="ru" />;
+}

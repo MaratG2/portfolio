@@ -4,7 +4,8 @@ Next.js application deployed by Coolify.
 
 ## Portfolio
 
-Russian portfolio: `/`. English portfolio: `/en`.
+Greeting: `/` and `/en`. Archived portfolio: `/old` and `/en/old`.
+Illustrated résumé: `/test` and `/en/test`.
 Résumé readers: `/resume` and `/en/resume`, with Back and PDF download controls.
 
 Both pages render on the server and share approved public content in
